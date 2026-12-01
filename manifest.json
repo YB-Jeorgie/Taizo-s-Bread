@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Bread Stealer Prank",
+  "version": "1.0",
+  "description": "A hand steals your window and replaces it with bread.",
+  "permissions": ["activeTab", "scripting"],
+  "icons": {
+    "16": "bread.png",
+    "48": "bread.png",
+    "128": "bread.png"
+  },
+  "action": {
+    "default_title": "Replace window with bread",
+    "default_icon": {
+      "16": "bread.png",
+      "48": "bread.png",
+      "128": "bread.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["hand.png", "bread.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
