@@ -1,4 +1,4 @@
-# 🍞 Bread Stealer Prank (Chrome Extension)
+# 🍞 Taizo's Bread (Chrome Extension)
 
 A hand steals your window and replaces it with bread
 
