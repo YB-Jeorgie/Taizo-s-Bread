@@ -1,6 +1,6 @@
 # 🍞 Taizo's Bread (Chrome Extension)
 
-A hand steals your window and replaces it with bread
+Taizo steals your window and turns it with bread
 
 ---
 
@@ -17,7 +17,7 @@ Because this extension is hosted directly on GitHub, you can install it in less 
 
 ### Step 1: Download the Extension
 1. Go to the **[Releases](../../releases)** section on the right side of this page.
-2. Under the latest release, download **`BreadStealerPrank.zip`**.
+2. Under the latest release, download **`Taizo's Bread.zip`**.
 3. **Unzip / Extract** the downloaded `.zip` file into a regular folder on your computer.
    * *Windows:* Right-click the file > **Extract All...**
    * *Chromebook / Mac:* Double-click the `.zip` file to extract it.
