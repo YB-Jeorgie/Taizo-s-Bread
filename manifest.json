@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Bread Stealer Prank",
+  "name": "Taizo's Bread",
   "version": "1.0",
   "description": "A hand steals your window and replaces it with bread.",
   "permissions": ["activeTab", "scripting"],
