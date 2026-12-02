@@ -1,6 +1,6 @@
 # 🍞 Taizo's Bread (Chrome Extension)
 
-Taizo steals your window and turns it with bread
+An Extension Where Taizo steals your Open Chrome Window and turns it with bread
 
 ---
 
@@ -48,3 +48,5 @@ Because this extension is hosted directly on GitHub, you can install it in less 
 * `background.js` – Service worker that injects the hand and bread animation onto the active tab.
 * `hand.png` – Transparent image of the reaching hand.
 * `bread.png` – Transparent image of the loaf of bread (also used as the toolbar icon).
+
+Note: This Can only run on Pc, Laptops, Chromebooks, and only desktop Devices
